@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>报告核验</title>
+<style>
+  :root{
+    --blue:#2f6bff; --blue-dark:#1f55d6; --ink:#1f2937; --sub:#6b7280;
+    --line:#e5e7eb; --bg:#f3f5f9; --card:#fff; --ok:#22a06b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;background:var(--bg);color:var(--ink);padding:16px;line-height:1.6}
+  .wrap{max-width:720px;margin:0 auto}
+  .head{background:var(--blue);color:#fff;border-radius:16px;padding:20px 18px;margin-bottom:14px}
+  .head .tag{display:inline-block;background:rgba(255,255,255,.22);border-radius:999px;padding:2px 10px;font-size:12px;margin-bottom:8px}
+  .head h1{font-size:20px;margin-bottom:4px}
+  .head p{font-size:13px;opacity:.92}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px}
+  .card h2{font-size:15px;color:var(--blue-dark);border-left:3px solid var(--blue);padding-left:10px;margin-bottom:12px}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  th{color:var(--sub);font-weight:500;width:34%;white-space:nowrap}
+  tr:last-child td{border-bottom:none}
+  .badge{display:inline-block;background:#ecfdf3;color:var(--ok);border:1px solid #a7e8c9;border-radius:999px;padding:2px 12px;font-size:13px}
+  .foot{text-align:center;color:var(--sub);font-size:12px;padding:8px 0 16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="head">
+    <span class="tag">REPORT VERIFY</span>
+    <h1>报告核验</h1>
+    <p>浙江元本检测技术股份有限公司</p>
+    <p>报告编号：BGJJTKY2600001</p>
+  </header>
+
+  <section class="card">
+    <h2>核验结果</h2>
+    <table>
+      <tr><th>核验状态</th><td><span class="badge">已完成</span></td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>报告信息</h2>
+    <table>
+      <tr><th>报告编号</th><td>BGJJTKY2600001</td></tr>
+      <tr><th>委托单位</th><td>温州建设集团有限公司</td></tr>
+      <tr><th>工程名称</th><td>温州最高楼项目</td></tr>
+      <tr><th>样品名称</th><td>混凝土试块</td></tr>
+      <tr><th>委托日期</th><td>2026-12-10</td></tr>
+    </table>
+  </section>
+
+  <p class="foot">2026-12-10</p>
+</div>
+</body>
+</html>
